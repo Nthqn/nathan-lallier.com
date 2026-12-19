@@ -152,6 +152,8 @@ const blocs = [
   .prose-projet :global(.archi-vm) { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; padding: 6px 10px; font-family: var(--font-mono); font-size: 0.8rem; color: var(--text-primary); }
   .prose-projet :global(.archi-link) { font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-text); text-align: center; }
   .prose-projet :global(.archi-link)::before { content: '⇄'; display: block; font-size: 1.4rem; }
+  .prose-projet :global(img) { display: block; width: 100%; height: auto; border-radius: var(--radius-card); box-shadow: var(--shadow-card); margin: 18px 0 6px; }
+  .prose-projet :global(a:has(> img)) { display: block; cursor: zoom-in; }
   @media (max-width: 980px) { .projet-layout { grid-template-columns: 1fr; } }
   @media (max-width: 640px) { .prose-projet :global(.archi) { grid-template-columns: 1fr; } }
 </style>
