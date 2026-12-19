@@ -12,13 +12,15 @@ technologies: ["pfSense (CARP)", "VPN IPsec", "OpenVPN + LDAPS", "AD DS (tiering
 faits:
   - { label: "Périmètre", valeur: "2 sites, siège et atelier" }
   - { label: "Type", valeur: "Refonte de SI et maquette" }
-  - { label: "Livrables", valeur: "DAT, schémas, 10 scripts" }
+  - { label: "Livrables", valeur: "DAT de 57 pages, 10 scripts" }
   - { label: "Objectif", valeur: "Sécurité et croissance" }
 besoin: "Remplacer un réseau à plat et une administration fragile par un SI sécurisé, redondé et prêt à accueillir de nouveaux sites et salariés."
 realisation: "Conception de l'architecture cible (DAT), puis maquette sur deux PC reliés en Ethernet pour valider les choix : pare-feu, AD, PKI, VPN, supervision et sauvegarde."
 resultat: "Maquette fonctionnelle présentée en soutenance, avec démonstrations du tiering, du filtrage inter-VLAN, du VPN nomade, des certificats et des tickets automatiques."
 documents:
-  - { titre: "Dossier d'architecture technique", url: "https://github.com/Nthqn/neolink-industries/blob/main/docs/DAT.md", detail: "Markdown · GitHub" }
+  - { titre: "DAT complet", url: "/assets/docs/DAT-NeoLink-Industries.pdf", detail: "PDF · 3,9 Mo" }
+  - { titre: "Réseau et filtrage", url: "/assets/docs/DAT-NeoLink-Industries.pdf#page=25", detail: "p. 25" }
+  - { titre: "Règles de filtrage", url: "/assets/docs/DAT-NeoLink-Industries.pdf#page=51", detail: "p. 51" }
   - { titre: "Scripts d'administration", url: "https://github.com/Nthqn/neolink-industries/tree/main/scripts", detail: "PowerShell et Bash" }
 traduction:
   titre: "NeoLink"
@@ -29,7 +31,7 @@ traduction:
   faits:
     - { label: "Scope", valeur: "2 sites, head office and workshop" }
     - { label: "Type", valeur: "IT redesign and lab" }
-    - { label: "Deliverables", valeur: "Architecture document, diagrams, 10 scripts" }
+    - { label: "Deliverables", valeur: "57-page architecture document, 10 scripts" }
     - { label: "Goal", valeur: "Security and growth" }
   besoin: "Replace a flat network and fragile administration with a secure, redundant IT system ready for new sites and staff."
   realisation: "Designed the target architecture (technical architecture document), then built a lab on two PCs linked by Ethernet to validate the choices: firewalls, AD, PKI, VPN, monitoring and backup."
