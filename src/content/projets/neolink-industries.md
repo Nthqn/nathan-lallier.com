@@ -7,7 +7,7 @@ categorie: "Refonte de SI"
 contexte: "Projet de groupe CESI FISA Informatique (UE 5.2), à trois"
 annee: 2026
 ordre: 0
-depot: "Nthqn/neolink-refonte-si"
+depot: "Nthqn/neolink-industries"
 technologies: ["pfSense (CARP)", "VPN IPsec", "OpenVPN + LDAPS", "AD DS (tiering)", "RODC", "GPO", "PKI AD CS", "DFS-N / DFS-R", "Kea DHCP (HA)", "Zabbix", "GLPI", "Veeam", "Docker", "PowerShell"]
 faits:
   - { label: "Périmètre", valeur: "2 sites, siège et atelier" }
@@ -18,8 +18,8 @@ besoin: "Remplacer un réseau à plat et une administration fragile par un SI s�
 realisation: "Conception de l'architecture cible (DAT), puis maquette sur deux PC reliés en Ethernet pour valider les choix : pare-feu, AD, PKI, VPN, supervision et sauvegarde."
 resultat: "Maquette fonctionnelle présentée en soutenance, avec démonstrations du tiering, du filtrage inter-VLAN, du VPN nomade, des certificats et des tickets automatiques."
 documents:
-  - { titre: "Dossier d'architecture technique", url: "https://github.com/Nthqn/neolink-refonte-si/blob/main/docs/DAT.md", detail: "Markdown · GitHub" }
-  - { titre: "Scripts d'administration", url: "https://github.com/Nthqn/neolink-refonte-si/tree/main/scripts", detail: "PowerShell et Bash" }
+  - { titre: "Dossier d'architecture technique", url: "https://github.com/Nthqn/neolink-industries/blob/main/docs/DAT.md", detail: "Markdown · GitHub" }
+  - { titre: "Scripts d'administration", url: "https://github.com/Nthqn/neolink-industries/tree/main/scripts", detail: "PowerShell et Bash" }
 traduction:
   titre: "NeoLink"
   titreAccent: "Industries"
